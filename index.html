@@ -1,0 +1,25 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>링크 미리보기</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>링크 미리보기</h1>
+    <form id="form">
+      <label for="url">사이트 주소</label>
+      <div class="row">
+        <input id="url" type="text" inputmode="url" placeholder="예: github.com" autocomplete="off" required>
+        <button type="submit">추가</button>
+      </div>
+    </form>
+    <p id="status" role="status"></p>
+    <section id="list" aria-label="미리보기 목록"></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
